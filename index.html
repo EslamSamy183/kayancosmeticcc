@@ -466,7 +466,7 @@
       <div class="space-y-3">
         <!-- 1. Direct WhatsApp Chat -->
         <a
-          href="https://wa.me/201159058710"
+          href="https://wa.me/201068891047"
           target="_blank"
           rel="noopener noreferrer"
           class="gloss-btn flex items-center justify-between bg-gradient-to-r from-[#F0FDF4] to-white hover:to-[#DCFCE7]/70 border border-emerald-200 rounded-2xl p-3.5 sm:p-4 shadow-card group"
@@ -691,9 +691,9 @@
             </div>
           </div>
 
-          <!-- InstaPay Box -->
-          <div class="rounded-2xl bg-gradient-to-br from-[#FAF5FF] to-white border border-purple-200/70 p-4">
-            <div class="flex items-center justify-between gap-2 mb-2">
+          <!-- InstaPay Box (Address + Mobile Number) -->
+          <div class="rounded-2xl bg-gradient-to-br from-[#FAF5FF] to-white border border-purple-200/70 p-4 space-y-2.5">
+            <div class="flex items-center justify-between gap-2">
               <div class="flex items-center gap-2">
                 <span class="w-7 h-7 rounded-lg bg-[#6D28D9] text-white flex items-center justify-center text-xs font-black">
                   <i class="fa-solid fa-bolt"></i>
@@ -703,6 +703,7 @@
               <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-purple-100 text-[#6D28D9]">Instant</span>
             </div>
 
+            <!-- InstaPay Address -->
             <div class="flex items-center justify-between gap-2 bg-white border border-purple-100 rounded-xl px-3.5 py-2.5">
               <span id="ip-address" class="font-latin font-bold text-sm sm:text-base text-[#240615] select-all break-all" dir="ltr">
                 elhussieny.mahmoud@instapay
@@ -710,6 +711,24 @@
               <button
                 type="button"
                 onclick="copyText('elhussieny.mahmoud@instapay', 'تم نسخ عنوان إنستا باي: elhussieny.mahmoud@instapay')"
+                class="gloss-btn inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-gradient-to-r from-[#7C3AED] to-[#EC006E] text-white text-xs font-extrabold shadow cursor-pointer shrink-0"
+              >
+                <i class="fa-regular fa-copy"></i>
+                <span data-i18n="copyBtn">نسخ</span>
+              </button>
+            </div>
+
+            <!-- InstaPay Mobile Number -->
+            <div class="flex items-center justify-between gap-2 bg-white border border-purple-100 rounded-xl px-3.5 py-2.5">
+              <div class="flex items-center gap-2 min-w-0">
+                <span class="text-[11px] font-bold text-[#6D28D9] shrink-0" data-i18n="ipPhoneTag">رقم الموبايل</span>
+                <span id="ip-phone" class="font-latin font-extrabold text-sm sm:text-base text-[#240615] tracking-wider select-all" dir="ltr">
+                  01159058710
+                </span>
+              </div>
+              <button
+                type="button"
+                onclick="copyText('01159058710', 'تم نسخ رقم إنستا باي: 01159058710')"
                 class="gloss-btn inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-gradient-to-r from-[#7C3AED] to-[#EC006E] text-white text-xs font-extrabold shadow cursor-pointer shrink-0"
               >
                 <i class="fa-regular fa-copy"></i>
@@ -765,6 +784,7 @@
         paySubtitle: "ادفع بسهولة عبر فودافون كاش أو إنستا باي (بالرقم أو بالعنوان المباشر)",
         vfLabel: "فودافون كاش • Vodafone Cash",
         ipLabel: "إنستا باي • InstaPay",
+        ipPhoneTag: "رقم الموبايل",
         copyBtn: "نسخ",
         footerText: "كيان | Kayan Cosmetic — جميع الحقوق محفوظة"
       },
@@ -804,6 +824,7 @@
         paySubtitle: "Pay easily via Vodafone Cash or InstaPay",
         vfLabel: "Vodafone Cash • فودافون كاش",
         ipLabel: "InstaPay • إنستا باي",
+        ipPhoneTag: "Mobile Number",
         copyBtn: "Copy",
         footerText: "Kayan Cosmetic | كيان — All Rights Reserved"
       }
